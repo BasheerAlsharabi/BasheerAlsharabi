@@ -98,6 +98,25 @@ I'm a **Software Engineer with 4 years of professional experience**, currently w
   </a>
 </div>
 
+## 📊 GitHub Statistics
+
+<div align="center">
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BasheerAlsharabi&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" alt="Basheer's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BasheerAlsharabi&layout=compact&hide_border=true&theme=tokyonight" alt="Most used programming languages" />
+
+  <br/>
+
+  <img src="https://streak-stats.demolab.com?user=BasheerAlsharabi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BasheerAlsharabi&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+</div>
+
 ## 🎯 Engineering Interests
 
 <p align="center">
