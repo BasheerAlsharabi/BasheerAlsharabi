@@ -14,9 +14,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer with **4 years of professional experience**, currently working at **Deep Safer**. My primary focus is frontend engineering—building polished user interfaces, reusable components, and maintainable application foundations.
+I'm a Software Engineer with **4 years of professional experience**, currently working at a **private technology company**. My primary focus is frontend engineering—building polished user interfaces, reusable components, and maintainable application foundations.
 
-- 💼 **Current role:** Software Engineer at Deep Safer.
+- 💼 **Current role:** Software Engineer at a private technology company.
 - ⚛️ **Core focus:** React, TypeScript, JavaScript, and modern frontend engineering.
 - 🧩 **What I build:** Reusable UI components, themes, design tokens, and internal packages.
 - 🏗️ **What interests me:** Software architecture, system design, monorepos, and developer experience.
@@ -24,7 +24,7 @@ I'm a Software Engineer with **4 years of professional experience**, currently w
 
 ## 💼 Professional Experience
 
-**Software Engineer · Deep Safer**  
+**Software Engineer · Private Technology Company**  
 *Full-time · November 2022 – Present*
 
 - Develop modern, high-quality web interfaces.
@@ -60,7 +60,7 @@ I focus on the engineering practices that make frontend projects reliable, maint
 - **Architecture:** Clear app/package boundaries, controlled dependency direction, and Architecture Decision Records (ADRs).
 - **Maintainability:** Shared tooling, reusable design tokens, theme contracts, and consistent code standards.
 
-## 🚀 Public Projects
+## 🚀 Featured Project
 
 <div align="center">
 
@@ -70,16 +70,55 @@ I focus on the engineering practices that make frontend projects reliable, maint
 
 ### [React Monorepo Design System](https://github.com/BasheerAlsharabi/react-monorepo-design-system)
 
-**A modular foundation for building consistent, reusable React applications.**
+**A modular foundation for building consistent, accessible, and reusable React applications.**
 
 </div>
 
-- Built with **React, TypeScript, and Vite**.
-- Organized with **pnpm Workspaces** and **Turborepo**.
-- Includes reusable packages for UI components, design tokens, themes, icons, hooks, and utilities.
-- Includes documentation, a playground, and an example application.
-- Includes automated quality checks, component tests, and end-to-end tests.
-- Focuses on clear package boundaries, accessibility, reusability, and maintainability.
+### Project at a glance
+
+A multi-package React ecosystem designed to establish consistent UI foundations and make shared frontend capabilities easier to maintain, verify, and reuse across applications.
+
+- **Core stack:** React, TypeScript, Vite, pnpm Workspaces, and Turborepo.
+- **Design foundation:** Framework-agnostic design tokens and a theme system supporting light, dark, and custom themes.
+- **Reusable packages:** UI components, icons, hooks, utilities, tokens, and theming.
+- **Developer experience:** Documentation site, interactive playground, and a consumer example application.
+- **Quality workflow:** ESLint, Prettier, Vitest, React Testing Library, Playwright, GitHub Actions, and Changesets.
+- **Package distribution:** Public package exports, build verification, and package dry-run checks.
+
+### Architecture
+
+```text
+apps/
+  docs          → component and design-system documentation
+  playground    → interactive component exploration
+  example-app   → real consumer integration
+
+packages/
+  ui            → reusable React components
+  tokens        → design tokens and CSS variables
+  theme         → theme contract and React integration
+  icons         → accessible SVG icons
+  hooks         → reusable React hooks
+  utils         → framework-agnostic utilities
+```
+
+### Engineering focus
+
+- Clear boundaries between applications and reusable packages.
+- Controlled dependency direction and public package entry points.
+- Accessible component behavior, including keyboard interaction and focus management.
+- Consistent design tokens and theme contracts.
+- Automated checks for formatting, linting, types, tests, builds, and package integrity.
+
+### Explore the project
+
+- [Repository and setup guide](https://github.com/BasheerAlsharabi/react-monorepo-design-system)
+- [Architecture Decision Records](https://github.com/BasheerAlsharabi/react-monorepo-design-system/tree/main/docs/adr)
+- [UI package](https://github.com/BasheerAlsharabi/react-monorepo-design-system/tree/main/packages/ui)
+- [Design tokens](https://github.com/BasheerAlsharabi/react-monorepo-design-system/tree/main/packages/tokens)
+- [Theme package](https://github.com/BasheerAlsharabi/react-monorepo-design-system/tree/main/packages/theme)
+- [Documentation app](https://github.com/BasheerAlsharabi/react-monorepo-design-system/tree/main/apps/docs)
+- [Playground app](https://github.com/BasheerAlsharabi/react-monorepo-design-system/tree/main/apps/playground)
 
 ## 🔭 Currently Building
 
