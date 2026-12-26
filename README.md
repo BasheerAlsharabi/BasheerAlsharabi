@@ -20,7 +20,7 @@ I'm a Software Engineer with **4 years of professional experience**, currently w
 - ⚛️ **Core focus:** React, TypeScript, JavaScript, and modern frontend engineering.
 - 🧩 **What I build:** Reusable UI components, themes, design tokens, and internal packages.
 - 🏗️ **What interests me:** Software architecture, system design, monorepos, and developer experience.
-- 🔍 **Engineering values:** Clean code, maintainability, code quality, and thoughtful technical decisions.
+- 🔍 **Engineering values:** Clean code, maintainability, accessibility, code quality, and thoughtful technical decisions.
 
 ## 💼 Professional Experience
 
@@ -44,8 +44,21 @@ I'm a Software Engineer with **4 years of professional experience**, currently w
 | **Forms & Validation** | React Hook Form · ArkType |
 | **Routing** | React Router |
 | **Backend & APIs** | Node.js · Express.js · REST APIs · Python |
-| **Monorepo & Tooling** | pnpm Workspaces · Turborepo · ESLint |
+| **Monorepo & Build** | pnpm Workspaces · Turborepo · Vite |
+| **Testing** | Vitest · React Testing Library · Playwright |
+| **Code Quality & Delivery** | ESLint · Prettier · GitHub Actions · Changesets |
 | **Version Control & IDE** | Git · GitHub · GitLab · VS Code |
+
+## 🧪 Engineering Practices
+
+I focus on the engineering practices that make frontend projects reliable, maintainable, and easier to extend.
+
+- **Testing:** Unit and component testing with Vitest and React Testing Library, plus end-to-end testing with Playwright.
+- **Continuous Integration:** GitHub Actions workflows for formatting, linting, type-checking, tests, builds, and package verification.
+- **Accessible UI:** Keyboard interaction and focus management in interactive components.
+- **Package Engineering:** Public package exports, build verification, package dry-runs, and Changesets-based versioning workflows.
+- **Architecture:** Clear app/package boundaries, controlled dependency direction, and Architecture Decision Records (ADRs).
+- **Maintainability:** Shared tooling, reusable design tokens, theme contracts, and consistent code standards.
 
 ## 🚀 Public Projects
 
@@ -65,7 +78,16 @@ I'm a Software Engineer with **4 years of professional experience**, currently w
 - Organized with **pnpm Workspaces** and **Turborepo**.
 - Includes reusable packages for UI components, design tokens, themes, icons, hooks, and utilities.
 - Includes documentation, a playground, and an example application.
+- Includes automated quality checks, component tests, and end-to-end tests.
 - Focuses on clear package boundaries, accessibility, reusability, and maintainability.
+
+## 🔭 Currently Building
+
+**React Monorepo Design System**
+
+Developing a reusable React foundation with a focus on design tokens, theming, accessible UI components, package boundaries, documentation, and reliable release workflows.
+
+[Explore the repository](https://github.com/BasheerAlsharabi/react-monorepo-design-system) · [View architecture decisions](https://github.com/BasheerAlsharabi/react-monorepo-design-system/tree/main/docs/adr)
 
 ## 📊 GitHub Activity
 
@@ -78,7 +100,7 @@ Explore my public repositories and contribution history:
 
 ## 🎯 Engineering Interests
 
-Frontend Architecture · System Design · Design Systems · Monorepo Architecture · Developer Experience · Code Quality · Maintainable Software
+Frontend Architecture · System Design · Design Systems · Monorepo Architecture · Developer Experience · Testing & Quality Engineering · Accessibility · Maintainable Software
 
 ---
 
