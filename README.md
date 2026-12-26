@@ -74,6 +74,67 @@ I focus on the engineering practices that make frontend projects reliable, maint
 
 </div>
 
+### Visual Gallery
+
+*Real screenshots captured from the working documentation portal, interactive playground, and example consumer app — alternating light and dark themes. Click any image to view it at full resolution.*
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/screenshots/docs-portal.png">
+        <img src="assets/screenshots/docs-portal.png" width="100%" alt="RDS Portal showing search, category and status filters, and monorepo project cards in light mode" />
+      </a>
+      <br />
+      <strong>Projects Portal (<code>@rds/docs</code>)</strong><br />
+      <sub>Searchable catalog of workspace apps and packages with category and status filters (light mode).</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/screenshots/docs-tokens-dark.png">
+        <img src="assets/screenshots/docs-tokens-dark.png" width="100%" alt="Design Tokens documentation showing semantic color swatches and primitive blue scale in dark mode" />
+      </a>
+      <br />
+      <strong>Design Tokens (<code>@rds/tokens</code> &amp; <code>@rds/theme</code>)</strong><br />
+      <sub>Live semantic color swatches and primitive scales updating dynamically in dark mode.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/screenshots/playground-alert-dark.png">
+        <img src="assets/screenshots/playground-alert-dark.png" width="100%" alt="RDS Playground displaying an interactive Alert component preview, generated JSX snippet, and prop controls in dark mode" />
+      </a>
+      <br />
+      <strong>Interactive Playground (<code>@rds/playground</code>)</strong><br />
+      <sub>Live prop controls across all 16 <code>@rds/ui</code> components with instant JSX snippet generation (dark mode).</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/screenshots/docs-components.png">
+        <img src="assets/screenshots/docs-components.png" width="100%" alt="Component API reference documentation displaying Button and Text usage snippets and prop tables in light mode" />
+      </a>
+      <br />
+      <strong>Component API Reference (<code>@rds/docs</code>)</strong><br />
+      <sub>Structured prop tables, accessibility notes, and copy-ready usage snippets (light mode).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/screenshots/example-dashboard-light.png">
+        <img src="assets/screenshots/example-dashboard-light.png" width="100%" alt="Example App Component Registry Dashboard built with TanStack Table showing search, filters, column visibility toggles, status badges, and pagination in light mode" />
+      </a>
+      <br />
+      <strong>Example Consumer App (<code>@rds/example-app</code>)</strong><br />
+      <sub>TanStack Table registry dashboard with sorting, filtering, column toggles, and pagination (light mode).</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/screenshots/example-dialog-dark.png">
+        <img src="assets/screenshots/example-dialog-dark.png" width="100%" alt="Example App showing an accessible Reset preferences modal dialog with focus management and Escape dismissal in dark mode" />
+      </a>
+      <br />
+      <strong>Accessible Dialog &amp; Theming (<code>@rds/example-app</code>)</strong><br />
+      <sub>Keyboard-dismissible modal dialog with focus restoration and runtime dark theme switching.</sub>
+    </td>
+  </tr>
+</table>
+
 ### Project at a glance
 
 A multi-package React ecosystem designed to establish consistent UI foundations and make shared frontend capabilities easier to maintain, verify, and reuse across applications.
