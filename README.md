@@ -189,6 +189,18 @@ Developing a reusable React foundation with a focus on design tokens, theming, a
 
 [Explore the repository](https://github.com/BasheerAlsharabi/react-monorepo-design-system) · [View architecture decisions](https://github.com/BasheerAlsharabi/react-monorepo-design-system/tree/main/docs/adr)
 
+### Portfolio CMS (In Development)
+
+A bilingual (Arabic/English) portfolio platform built with React, Vite, and TypeScript. The project is being developed to present professional experience, skills, projects, and case studies, with a structured content model intended to support future CMS capabilities.
+
+- **Current focus:** Repository foundation, content modeling, and defining the public portfolio structure.
+- **Planned direction:** A private content-management experience and backend integration, subject to design review.
+- **Status:** In Development — not yet a completed or deployed CMS.
+
+[Explore Portfolio CMS](https://github.com/BasheerAlsharabi/portfolioProject)
+
+---
+
 ## 📊 GitHub Activity
 
 Explore my public repositories and contribution history:
