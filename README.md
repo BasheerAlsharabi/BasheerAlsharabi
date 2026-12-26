@@ -1,13 +1,15 @@
 <h1 align="center">Hi, I'm Basheer Mohammed 👋</h1>
 
-<h3 align="center">Full Stack Developer · Frontend-Focused Software Engineer</h3>
+<h3 align="center">Software Engineer | Frontend-Focused Full Stack Developer</h3>
 
 <p align="center">
-  I build modern web applications with a focus on thoughtful architecture,
-  reusable components, and maintainable code.
+  4 years of professional experience building modern web applications,
+  reusable frontend solutions, and maintainable software.
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/basheer-mohammed-72040b262">LinkedIn</a>
+  ·
   <a href="https://github.com/BasheerAlsharabi">GitHub</a>
   ·
   <a href="https://github.com/BasheerAlsharabi/react-monorepo-design-system">Featured Project</a>
@@ -17,13 +19,25 @@
 
 ## About Me
 
-I'm a Software Engineer with a strong focus on frontend development and experience working across modern JavaScript applications.
+I'm a Software Engineer with **4 years of professional experience** and a strong focus on frontend engineering. I build high-quality web interfaces and reusable software foundations, while continuously growing my skills in software architecture and system design.
 
-- Build responsive, component-driven interfaces with **React, TypeScript, and JavaScript**.
-- Work with reusable UI foundations, shared packages, and **monorepo** project structures.
-- Interested in **software architecture, system design, and scalable frontend engineering**.
-- Value clean code, maintainability, code quality, and practical engineering decisions.
-- Continuously expanding my skills across frontend and backend technologies.
+- Specialized in **React, TypeScript, and modern frontend development**.
+- Experienced in building reusable components, internal packages, themes, and shared UI foundations.
+- Familiar with monorepo workflows and organizing applications into maintainable packages.
+- Contribute to code reviews, engineering quality, and collaborative system design.
+- Interested in scalable architecture, developer experience, and maintainable software.
+
+## Professional Experience
+
+### Software Engineer · Deep Safer
+**Full-time | November 2022 – Present**
+
+- Design and develop modern, high-quality web interfaces.
+- Review code and help maintain consistent code quality and clean coding practices.
+- Guide and support team members by explaining project structure and implementation patterns.
+- Build themes and internal reusable packages to support shared development needs.
+- Participate in system design discussions and technical decisions in collaboration with the department supervisor.
+- Work on web application areas including dashboards, authentication flows, API integrations, landing pages, and search experiences.
 
 ## Skills & Technologies
 
@@ -31,23 +45,27 @@ I'm a Software Engineer with a strong focus on frontend development and experien
 - React · TypeScript · JavaScript
 - Vite · HTML5 · CSS3 · SCSS
 - Tailwind CSS · UnoCSS
+- PrimeReact · Chart.js
 
-**State, Data & Forms**
+**State Management, Routing & Forms**
 - Zustand
 - TanStack Query
+- React Router
 - React Hook Form
+- ArkType
 
-**Backend & APIs**
-- Node.js · Express.js
-- REST API development
+**Backend & API Development**
+- Node.js
+- REST APIs
 - Python
 
 **Architecture & Engineering**
-- Component-based architecture
-- Reusable packages and shared UI systems
-- Monorepo architecture
-- Design tokens and theming
-- Code review and maintainability
+- Component-Based Architecture
+- Reusable Components & Internal Packages
+- Monorepo Architecture
+- Design Systems, Themes & Design Tokens
+- Code Review & Code Quality
+- System Design Collaboration
 
 **Tools & Workflow**
 - Git · GitHub · GitLab
@@ -61,16 +79,16 @@ I'm a Software Engineer with a strong focus on frontend development and experien
 
 A modular React design system organized as a monorepo, focused on reusable foundations and maintainable frontend development.
 
-- Built around **React, TypeScript, and Vite**.
+- Built with **React, TypeScript, and Vite**.
 - Uses **pnpm Workspaces** and **Turborepo** to organize applications and packages.
-- Structured around reusable packages for UI, design tokens, themes, icons, hooks, and utilities.
+- Organized into reusable packages for UI components, design tokens, themes, icons, hooks, and utilities.
 - Includes documentation, a playground, and an example application.
-- Explores scalable package boundaries and consistent design foundations.
+- Focuses on maintainable package boundaries and consistent design foundations.
 
-## Current Engineering Interests
+## Engineering Interests
 
 - Frontend and application architecture
-- System design and software engineering principles
+- Software design principles and system design
 - Design systems and reusable component libraries
 - Monorepo tooling and developer experience
 - Code quality, maintainability, and performance
@@ -78,5 +96,5 @@ A modular React design system organized as a monorepo, focused on reusable found
 ---
 
 <p align="center">
-  <i>Building with curiosity. Improving through practice. Engineering for the long term.</i>
+  <i>Building thoughtfully. Learning continuously. Growing as a software engineer.</i>
 </p>
