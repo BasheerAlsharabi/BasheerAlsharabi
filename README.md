@@ -189,15 +189,28 @@ Developing a reusable React foundation with a focus on design tokens, theming, a
 
 [Explore the repository](https://github.com/BasheerAlsharabi/react-monorepo-design-system) · [View architecture decisions](https://github.com/BasheerAlsharabi/react-monorepo-design-system/tree/main/docs/adr)
 
-### Portfolio CMS (In Development)
+### Portfolio CMS
 
-A bilingual (Arabic/English) portfolio platform built with React, Vite, and TypeScript. The project is being developed to present professional experience, skills, projects, and case studies, with a structured content model intended to support future CMS capabilities.
+A bilingual (Arabic/English) developer portfolio platform with a public, server-rendered website and a private content management system. Built as a **modular monolith**, it brings portfolio content, publishing workflows, authentication, and API services into one maintainable application.
 
-- **Current focus:** Repository foundation, content modeling, and defining the public portfolio structure.
-- **Planned direction:** A private content-management experience and backend integration, subject to design review.
-- **Status:** In Development — not yet a completed or deployed CMS.
+- **Public portfolio:** Localized Arabic and English pages for profile, experience, projects, case studies, skills, and contact, with server-rendered SEO metadata and published-content filtering.
+- **Private CMS:** Authenticated admin workspace for managing portfolio content, media, site settings, and contact messages, with Draft → Published → Archived workflows.
+- **Backend & data:** Versioned REST API, PostgreSQL persistence, Prisma data access, and validated content operations.
+- **Security foundations:** Argon2id password hashing, server-managed sessions, secure cookie controls, CSRF origin checks, and rate limiting.
+- **Localization:** Lingui for interface translations, with /en and /ar locale-prefixed routes and RTL/LTR document direction.
+- **Current status:** MVP implementation is present in the repository. Production deployment, cloud media storage, and execution of full browser E2E/database integration tests remain outstanding.
 
-[Explore Portfolio CMS](https://github.com/BasheerAlsharabi/portfolioProject)
+**Technology stack**
+
+- **Frontend & SSR:** React 19 · TypeScript · React Router 7 · Vite 6
+- **Styling & Localization:** UnoCSS · SCSS · Lingui 5
+- **Backend:** Node.js 22 · Express 5 · REST APIs · Zod
+- **Database & ORM:** PostgreSQL 16 · Prisma 6
+- **Authentication & Security:** Argon2id · server-side sessions · Helmet · CORS · rate limiting
+- **Testing & Quality:** Vitest · Supertest · Playwright (E2E setup; full execution pending) · ESLint · Prettier
+- **DevOps & Tooling:** Docker · Docker Compose · Nginx · GitHub Actions · pnpm
+
+[Explore Portfolio CMS](https://github.com/BasheerAlsharabi/portfolio-cms) · [View source and documentation](https://github.com/BasheerAlsharabi/portfolio-cms#readme)
 
 ---
 
